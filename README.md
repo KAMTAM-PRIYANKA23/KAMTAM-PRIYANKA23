@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Kamtam Priyanka
 
@@ -94,17 +94,7 @@ A task management application organized into frontend, backend and database laye
 
 ---
 
-### 04. LifeLink
-
-**Healthcare Technology · Application Development**
-
-A healthcare-focused application exploring emergency assistance and coordination through software.
-
-[Explore Repository →](https://github.com/KAMTAM-PRIYANKA23/LifeLink)
-
----
-
-### 05. Flight Search & Booking Engine
+### 04. Flight Search & Booking Engine
 
 **Application Development · Full-Stack Engineering**
 
@@ -114,7 +104,7 @@ An academic software project focused on flight search and booking workflows.
 
 ---
 
-### 06. Warehouse Robot Task Scheduler
+### 05. Warehouse Robot Task Scheduler
 
 **Artificial Intelligence · Problem Solving**
 
@@ -133,6 +123,7 @@ An academic project exploring artificial intelligence techniques for warehouse r
 | Machine Learning | Machine learning implementations and experiments | [View](https://github.com/KAMTAM-PRIYANKA23/Machine-Learning) |
 | Database Systems | Database design and SQL coursework | [View](https://github.com/KAMTAM-PRIYANKA23/DBSE-DBD) |
 | Operating Systems | Operating systems and system programming coursework | [View](https://github.com/KAMTAM-PRIYANKA23/OSSP_2520090001) |
+| [LifeLink](https://github.com/KAMTAM-PRIYANKA23/LifeLink) | Team capstone project exploring emergency healthcare coordination |
 
 ---
 
