@@ -22,15 +22,12 @@ KLH University | B.Tech | Expected Graduation 2029
 
 ## About Me
 
-I'm a Computer Science and Information Technology undergraduate interested in building reliable software, developing intelligent applications, and understanding how systems work beyond the application layer.
+I'm a B.Tech Computer Science and Information Technology student at KLH University, graduating in 2029.
 
-My projects span full-stack development, backend engineering, information retrieval, GPU-accelerated computing and cloud technologies.
+I enjoy building applications and understanding how things work behind the interface, from algorithms and databases to backend systems and AI.
 
-I enjoy solving problems through code, understanding the reasoning behind technical decisions, and improving implementations through testing, experimentation and performance analysis.
+My recent projects involve information retrieval, GPU computing and full-stack development. I'm currently strengthening my DSA and software engineering fundamentals.
 
-My current focus is strengthening my foundations in data structures, algorithms, software engineering and scalable application development.
-
----
 
 ## Featured Engineering Projects
 
